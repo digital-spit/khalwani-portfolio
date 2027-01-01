@@ -17,7 +17,7 @@ Positioning: practitioner-builder who codifies creative judgment into systems. T
 ```
 app/
 ├── layout.tsx                 # Root layout (smooth-scroll wrapper, cursor)
-├── page.tsx                   # Landing: Hero → Marquee → WorkIndex → About → Services → Contact
+├── page.tsx                   # Landing: Hero → Marquee → WorkIndex → About → Contact
 ├── globals.css
 ├── favicon.ico
 └── work/
@@ -36,7 +36,6 @@ components/
 ├── work-grid.tsx              # Full work grid on /work
 ├── case-hero.tsx              # Case study hero
 ├── about.tsx
-├── services.tsx
 └── contact.tsx
 ```
 

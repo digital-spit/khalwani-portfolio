@@ -12,7 +12,6 @@ import {
 const LINKS = [
   { href: "/work", label: "Work" },
   { href: "/#about", label: "About" },
-  { href: "/#services", label: "Services" },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -92,7 +91,7 @@ export default function Nav() {
           href="mailto:khaled.halwani@gmail.com"
           className="mono text-[11px] uppercase tracking-[0.22em] hidden md:inline-block"
         >
-          Get in touch
+          Email me
         </a>
 
         {/* Mobile menu trigger */}
@@ -175,7 +174,7 @@ export default function Nav() {
                 href="mailto:khaled.halwani@gmail.com"
                 className="mono text-[11px] uppercase tracking-[0.22em] text-bone"
               >
-                Get in touch
+                Email me
               </a>
               <div className="mono text-[11px] uppercase tracking-[0.22em] text-bone/45 mt-2">
                 khaled.halwani@gmail.com · Dubai, UAE

@@ -408,26 +408,3 @@ export const clients = [
   "Baur.de",
   "CarSwitch",
 ];
-
-export const services = [
-  {
-    n: "01",
-    title: "Creative Audits & Optimization",
-    body: "I dissect ad performance to find what's eating your spend. AI-powered attention mapping, fatigue detection, platform compliance, competitor benchmarking — turned into design changes you can actually ship.",
-  },
-  {
-    n: "02",
-    title: "Full-Funnel Creative Strategy",
-    body: "Awareness through conversion, mapped as a creative system. Roadmaps, DCO and automation strategy, A/B frameworks, regional adaptation — built for teams that want to compound learnings, not chase trends.",
-  },
-  {
-    n: "03",
-    title: "Ad Creative Production",
-    body: "Mobile-first video, conversion-focused statics, platform adaptations at scale. AI-assisted where it earns its place, hand-crafted where it has to count.",
-  },
-  {
-    n: "04",
-    title: "Training & Workshops",
-    body: "I teach in-house teams to think like a creative strategist and ship like a performance one. Hands-on audits, AI tooling, testing discipline — leveling up the people who do the work every day.",
-  },
-];
