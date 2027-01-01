@@ -10,8 +10,7 @@ export default function Contact() {
     >
       <div className="grid grid-cols-12 gap-6 mb-16">
         <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em] text-ink/55">
-          <div className="text-ember mb-2">§ 05</div>
-          Let&rsquo;s talk
+          <div className="text-ember mb-2">§ 04</div>
         </div>
         <div className="col-span-12 md:col-span-9">
           <motion.h2
@@ -21,8 +20,7 @@ export default function Contact() {
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             className="display text-[clamp(2.4rem,8vw,9rem)] leading-[0.95]"
           >
-            Have a brief that <br />
-            <span className="italic text-ember">deserves better</span> creative?
+            Contact<span className="text-ember">.</span>
           </motion.h2>
         </div>
       </div>
@@ -59,7 +57,7 @@ export default function Contact() {
               transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
               className="display italic text-ember text-[clamp(1.6rem,5.5vw,5.5rem)] leading-[1] block"
             >
-              Send the brief →
+              Email me →
             </motion.span>
           </div>
         </div>
@@ -67,7 +65,7 @@ export default function Contact() {
 
       {/* Footer grid */}
       <div className="grid grid-cols-12 gap-6 pt-16 border-t border-ink/15">
-        <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em]">
+        <div className="col-span-12 md:col-span-4 mono text-[11px] uppercase tracking-[0.22em]">
           <div className="text-ink/45 mb-2">Elsewhere</div>
           <a
             data-cursor
@@ -88,19 +86,13 @@ export default function Contact() {
             YouTube ↗
           </a>
         </div>
-        <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em]">
+        <div className="col-span-12 md:col-span-4 mono text-[11px] uppercase tracking-[0.22em]">
           <div className="text-ink/45 mb-2">Based</div>
           Dubai, UAE
           <br />
           GMT+4
         </div>
-        <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em]">
-          <div className="text-ink/45 mb-2">Engagements</div>
-          Advisory · Retained
-          <br />
-          Project · Workshop
-        </div>
-        <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em] md:text-right">
+        <div className="col-span-12 md:col-span-4 mono text-[11px] uppercase tracking-[0.22em] md:text-right">
           <div className="text-ink/45 mb-2">© 2026</div>
           Khaled Halwani
           <br />

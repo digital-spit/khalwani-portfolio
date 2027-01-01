@@ -59,3 +59,8 @@ The section above ("the images are dead, and git can't save you") is **wrong**. 
 - **Local trap:** on `next start`, three `/_next/image?...&w=384` requests (gucci, ca-drive, saie covers, webp) hung with no response until the server was restarted. Cause unknown (a stuck in-flight optimiser entry after an aborted capture is a guess). Not reproduced after restart. If a card is blank locally, restart before debugging the code.
 - **Headless capture traps:** `waitUntil: 'networkidle'` never settles on the home page (use `'load'`). Full-page screenshots taller than about 16,384 device px come out white at the bottom; capture at 1x.
 - **Not changed here (step 2):** palette, typography, the opening, the five flagship stories, Services/Engagements wording, "14+ years", "23 selected case studies".
+
+## 2027-01-01: the site shows work, it does not sell services (owner decision)
+
+- Removed: the Services section and menu link, the "Have a brief..." headline, the "Send the brief" hover text and the Engagements line. Contact labels are "Contact" or "Email me". Email, LinkedIn and YouTube stay.
+- Why: the site is hosted on Vercel Hobby, which is for personal or non-commercial use. `data/no-selling.test.ts` fails if the removed wording comes back.

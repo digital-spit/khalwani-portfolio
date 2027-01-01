@@ -43,7 +43,7 @@ export default function WorkPage() {
             href="mailto:khaled.halwani@gmail.com"
             className="text-ember underline underline-offset-4"
           >
-            Get in touch →
+            Email me →
           </a>
         </p>
       </section>

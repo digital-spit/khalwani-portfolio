@@ -172,7 +172,7 @@ export default async function CaseStudy({
             data-cursor-label="email"
             className="italic text-ember underline underline-offset-4"
           >
-            Get in touch →
+            Email me →
           </a>
         </p>
       </section>
