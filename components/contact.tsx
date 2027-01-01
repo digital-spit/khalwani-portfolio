@@ -11,7 +11,6 @@ export default function Contact() {
       <div className="grid grid-cols-12 gap-6 mb-16">
         <div className="col-span-12 md:col-span-3 mono text-[11px] uppercase tracking-[0.22em] text-ink/55">
           <div className="text-ember mb-2">§ 04</div>
-          Contact
         </div>
         <div className="col-span-12 md:col-span-9">
           <motion.h2
@@ -21,7 +20,7 @@ export default function Contact() {
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             className="display text-[clamp(2.4rem,8vw,9rem)] leading-[0.95]"
           >
-            Email <span className="italic text-ember">me.</span>
+            Contact<span className="text-ember">.</span>
           </motion.h2>
         </div>
       </div>
